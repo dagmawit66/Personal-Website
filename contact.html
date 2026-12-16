@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contact-page">
+        <h1>Contact Me</h1>
+
+        <p>
+            Thank you for visiting my personal website. If you would like
+            to contact me, please fill out the form below.
+        </p>
+
+        <form>
+            <p>
+                <label for="name">Your name:</label><br>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <p>
+                <label for="email">Your email:</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="topic">What is your message about?</label><br>
+                <select id="topic" name="topic">
+                    <option value="website">My website</option>
+                    <option value="school">School</option>
+                    <option value="other">Other</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="message">Your message:</label><br>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </p>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+        <p><a href="index.html">Go back to the Home page</a></p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,330 @@
+body {
+    margin: 0;
+    background-color: linen;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+.welcome {
+    margin: 35px;
+    padding: 25px;
+    text-align: center;
+}
+
+.profile img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile p {
+    margin: 10px 0 25px;
+}
+
+.welcome-text h1 {
+    margin-bottom: 15px;
+}
+
+.welcome-text p {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+.welcome-text a {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: sandybrown;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+#explore,
+#more-links,
+footer {
+    margin: 35px;
+}
+
+#explore {
+    text-align: center;
+}
+
+.page-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 220px;
+    min-height: 130px;
+    margin: 10px;
+    padding: 15px;
+    background-color: lightgrey;
+    border: 1px solid silver;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.page-card a,
+#more-links a {
+    color: saddlebrown;
+}
+
+#more-links a {
+    margin-right: 15px;
+}
+
+footer {
+    color: saddlebrown;
+}
+
+
+.about-page {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: lightgray;
+    border-radius: 20px;
+}
+
+.about-page h2 {
+    text-align: center;
+    color: saddlebrown;
+}
+
+.about-page img {
+    display: block;
+    width: 300px;
+    height: 300px;
+    margin: 20px auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-page p {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.education-page {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+.education-page h2,
+.education-page h3 {
+    text-align: center;
+}
+
+.education-page p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.education-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+.family-page {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+.family-page h1 {
+    text-align: center;
+}
+
+.family-page p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.family-page img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+
+.favorites-page {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.favorites-page h1,
+.favorites-page h2 {
+    color: saddlebrown;
+    text-align: center;
+}
+
+.favorites-page > div {
+    background-color: transparent;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.favorites-page p {
+    max-width: 700px;
+    margin: 15px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.favorites-page img,
+.favorites-page video {
+    display: block;
+    width: 350px;
+    max-width: 100%;
+    height: 220px;
+    margin: 20px auto;
+    object-fit: cover;
+}
+
+.favorites-page hr {
+    border: 1px solid tan;
+}
+
+.favorites-page > p:last-child {
+    text-align: center;
+}
+
+.goals-page {
+    margin: 30px;
+}
+
+.goals-page img {
+    width: 100%;
+    max-width: 500px;
+}
+
+.goals-page p,
+.goals-page li {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+
+.hobbies-page {
+    max-width: 850px;
+    margin: 35px auto;
+}
+
+.hobbies-page h1,
+.hobbies-page h2,
+.hobbies-page h3,
+.hobbies-page p {
+    text-align: center;
+}
+
+.hobbies-page > div {
+    background-color: mistyrose;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+
+.hobbies-page p {
+    line-height: 1.7;
+}
+
+.hobbies-page img {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.friends-page {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.friends-page h1,
+.friends-page h4 {
+    text-align: center;
+}
+
+.friends-page p {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.friends-page img {
+    display: block;
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    margin: 20px auto;
+}
+
+.friends-page video {
+    display: block;
+    width: 350px;
+    height: 200px;
+    margin: 20px auto;
+}
+
+.skills-page {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.skills-page h1,
+.skills-page h2 {
+    text-align: center;
+}
+
+.skills-page h2 {
+    color: saddlebrown;
+}
+
+.skills-page p {
+    max-width: 700px;
+    margin: 20px auto;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.skills-page ul {
+    width: fit-content;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+.contact-page {
+    margin: 35px;
+}
+
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.contact-page textarea {
+    width: 300px;
+    height: 100px;
+}
+
+.contact-page button {
+    background-color: sandybrown;
+    padding: 10px;
+}
+
+
+
+
